@@ -1,0 +1,18 @@
+import { type Id } from '@/convex/_generated/dataModel';
+
+type Props = {
+  nurseId: Id<'nurses'>;
+  assignmentId: Id<'assignments'>;
+};
+
+export const useUpdateToCompleted = ({ nurseId, assignmentId }: Props) => {
+  // const updateToCompleted = useMutation(api.posts.updateAssignmentToCompleted);
+  // useFocusEffect(
+  //   useCallback(() => {
+  //     const onHandle = async () => {
+  //       await updateToCompleted({ nurseId, assignmentId });
+  //     };
+  //     void onHandle();
+  //   }, [updateToCompleted, nurseId, assignmentId]),
+  // );
+};
